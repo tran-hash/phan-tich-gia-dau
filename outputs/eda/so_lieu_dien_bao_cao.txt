@@ -1,0 +1,20 @@
+Số quan sát thô (sau khi gộp WTI và Brent): 4268
+Số giá trị thiếu (NaN) trước khi làm sạch:
+WTI_Price       1
+Brent_Price    32
+Số phiên có giá <= 0: 1
+            WTI_Price  Brent_Price
+Date                              
+2020-04-20 -37.630001        25.57
+Kích thước dữ liệu sạch: (4268, 7) | 2010-01-04 -> 2026-12-18
+
+===== SỐ LIỆU CHÍNH ĐỂ ĐIỀN VÀO BÁO CÁO =====
+Số phiên giao dịch hợp lệ để tính tỷ suất: WTI=4265, Brent=4267
+WTI: độ lệch=0.878; độ nhọn dư (excess kurtosis)=24.36; độ lệch chuẩn ngày=2.64%
+WTI: tháng xác suất tăng CAO nhất = 1 (75.0%), THẤP nhất = 11 (29.4%)
+WTI: số năm quan sát mỗi tháng (min-max) = 16-17
+WTI: tuần có chỉ số mùa vụ CAO nhất = 21 (111.0), THẤP nhất = 2 (99.8)
+Brent: độ lệch=-0.464; độ nhọn dư (excess kurtosis)=11.36; độ lệch chuẩn ngày=2.33%
+Brent: tháng xác suất tăng CAO nhất = 1 (75.0%), THẤP nhất = 11 (29.4%)
+Brent: số năm quan sát mỗi tháng (min-max) = 16-17
+Brent: tuần có chỉ số mùa vụ CAO nhất = 21 (110.4), THẤP nhất = 2 (99.7)

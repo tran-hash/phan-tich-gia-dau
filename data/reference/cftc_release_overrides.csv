@@ -1,0 +1,43 @@
+cot_date,release_date,basis,reason,source
+2013-10-01,2013-10-25,official,Shutdown 2013: bao cao tri hoan dau tien phat hanh 25/10 (lich goc 04/10),https://www.cftc.gov/PressRoom/PressReleases/6745-13
+2013-10-08,2013-11-01,bounded,Shutdown 2013: tuan 28/10 co them 2 bao cao -> chan tren = thu Sau 01/11 (CFTC khong neu ngay chinh xac),https://www.cftc.gov/PressRoom/PressReleases/6745-13
+2013-10-15,2013-11-01,bounded,Shutdown 2013: tuan 28/10 co them 2 bao cao -> chan tren = thu Sau 01/11 (CFTC khong neu ngay chinh xac),https://www.cftc.gov/PressRoom/PressReleases/6745-13
+2013-10-22,2013-11-08,bounded,Shutdown 2013: tuan 04/11 co it nhat 2 bao cao -> chan tren = thu Sau 08/11 (CFTC khong neu ngay chinh xac),https://www.cftc.gov/PressRoom/PressReleases/6745-13
+2013-10-29,2013-11-08,bounded,Shutdown 2013: tuan 04/11 co it nhat 2 bao cao -> chan tren = thu Sau 08/11 (CFTC khong neu ngay chinh xac),https://www.cftc.gov/PressRoom/PressReleases/6745-13
+2014-12-23,2014-12-30,official,Le cuoi nam 2014: ky tiep theo cong bo thu Ba 30/12,https://www.cftc.gov/MarketReports/CommitmentsofTraders/HistoricalSpecialAnnouncements/index.htm
+2015-06-30,2015-07-06,official,Le 03/07/2015: ky tiep theo cong bo thu Hai 06/07,https://www.cftc.gov/MarketReports/CommitmentsofTraders/HistoricalSpecialAnnouncements/index.htm
+2018-12-24,2019-02-01,official,Shutdown 2018-19: du lieu 24/12/2018 phat hanh 01/02/2019,https://www.cftc.gov/PressRoom/PressReleases/7864-19
+2018-12-31,2019-02-05,modeled,Shutdown 2018-19: mo phong hang doi 2 bao cao/tuan (thu Ba+thu Sau) tu 05/02/2019,https://www.cftc.gov/PressRoom/PressReleases/7864-19
+2019-01-08,2019-02-08,modeled,Shutdown 2018-19: mo phong hang doi 2 bao cao/tuan (thu Ba+thu Sau) tu 05/02/2019,https://www.cftc.gov/PressRoom/PressReleases/7864-19
+2019-01-15,2019-02-12,modeled,Shutdown 2018-19: mo phong hang doi 2 bao cao/tuan (thu Ba+thu Sau) tu 05/02/2019,https://www.cftc.gov/PressRoom/PressReleases/7864-19
+2019-01-22,2019-02-15,modeled,Shutdown 2018-19: mo phong hang doi 2 bao cao/tuan (thu Ba+thu Sau) tu 05/02/2019,https://www.cftc.gov/PressRoom/PressReleases/7864-19
+2019-01-29,2019-02-19,modeled,Shutdown 2018-19: mo phong hang doi 2 bao cao/tuan (thu Ba+thu Sau) tu 05/02/2019,https://www.cftc.gov/PressRoom/PressReleases/7864-19
+2019-02-05,2019-02-22,modeled,Shutdown 2018-19: mo phong hang doi 2 bao cao/tuan (thu Ba+thu Sau) tu 05/02/2019,https://www.cftc.gov/PressRoom/PressReleases/7864-19
+2019-02-12,2019-02-26,modeled,Shutdown 2018-19: mo phong hang doi 2 bao cao/tuan (thu Ba+thu Sau) tu 05/02/2019,https://www.cftc.gov/PressRoom/PressReleases/7864-19
+2019-02-19,2019-03-01,modeled,Shutdown 2018-19: mo phong hang doi 2 bao cao/tuan (thu Ba+thu Sau) tu 05/02/2019,https://www.cftc.gov/PressRoom/PressReleases/7864-19
+2019-02-26,2019-03-05,modeled,Shutdown 2018-19: mo phong hang doi 2 bao cao/tuan (thu Ba+thu Sau) tu 05/02/2019,https://www.cftc.gov/PressRoom/PressReleases/7864-19
+2020-12-21,2020-12-28,official,Le Giang sinh 2020: du lieu thu Hai 21/12 cong bo thu Hai 28/12,https://www.cftc.gov/MarketReports/CommitmentsofTraders/HistoricalSpecialAnnouncements/index.htm
+2021-06-15,2021-06-21,official,Le Juneteenth 2021: hoan tu thu Sau 18/06 sang thu Hai 21/06,https://www.cftc.gov/MarketReports/CommitmentsofTraders/HistoricalSpecialAnnouncements/index.htm
+2023-01-31,2023-02-24,official,Su co mang ION 2023 (lich goc 03/02),https://www.cftc.gov/MarketReports/CommitmentsofTraders/HistoricalSpecialAnnouncements/index.htm
+2023-02-07,2023-03-03,official,Su co mang ION 2023 (lich goc 10/02),https://www.cftc.gov/MarketReports/CommitmentsofTraders/HistoricalSpecialAnnouncements/index.htm
+2023-02-14,2023-03-08,official,Su co mang ION 2023 (lich goc 17/02),https://www.cftc.gov/MarketReports/CommitmentsofTraders/HistoricalSpecialAnnouncements/index.htm
+2023-02-21,2023-03-10,official,Su co mang ION 2023 (lich goc 24/02),https://www.cftc.gov/MarketReports/CommitmentsofTraders/HistoricalSpecialAnnouncements/index.htm
+2023-02-28,2023-03-14,official,Su co mang ION 2023 (lich goc 03/03),https://www.cftc.gov/MarketReports/CommitmentsofTraders/HistoricalSpecialAnnouncements/index.htm
+2023-03-07,2023-03-16,official,Su co mang ION 2023 (lich goc 10/03),https://www.cftc.gov/MarketReports/CommitmentsofTraders/HistoricalSpecialAnnouncements/index.htm
+2023-03-14,2023-03-21,official,Su co mang ION 2023 (lich goc 17/03),https://www.cftc.gov/MarketReports/CommitmentsofTraders/HistoricalSpecialAnnouncements/index.htm
+2025-01-07,2025-01-13,official,"Quoc tang Carter: nghi thu Nam 09/01/2025, cong bo thu Hai 13/01",https://www.cftc.gov/MarketReports/CommitmentsofTraders/HistoricalSpecialAnnouncements/index.htm
+2025-09-30,2025-11-19,official,Government shutdown 2025 - lich bu (thong bao 09/12/2025),https://www.cftc.gov/MarketReports/CommitmentsofTraders/HistoricalSpecialAnnouncements/index.htm
+2025-10-07,2025-11-21,official,Government shutdown 2025 - lich bu (thong bao 09/12/2025),https://www.cftc.gov/MarketReports/CommitmentsofTraders/HistoricalSpecialAnnouncements/index.htm
+2025-10-14,2025-11-25,official,Government shutdown 2025 - lich bu (thong bao 09/12/2025),https://www.cftc.gov/MarketReports/CommitmentsofTraders/HistoricalSpecialAnnouncements/index.htm
+2025-10-21,2025-12-02,official,Government shutdown 2025 - lich bu (thong bao 09/12/2025),https://www.cftc.gov/MarketReports/CommitmentsofTraders/HistoricalSpecialAnnouncements/index.htm
+2025-10-28,2025-12-05,official,Government shutdown 2025 - lich bu (thong bao 09/12/2025),https://www.cftc.gov/MarketReports/CommitmentsofTraders/HistoricalSpecialAnnouncements/index.htm
+2025-11-04,2025-12-09,official,Government shutdown 2025 - lich bu (thong bao 09/12/2025),https://www.cftc.gov/MarketReports/CommitmentsofTraders/HistoricalSpecialAnnouncements/index.htm
+2025-11-10,2025-12-10,official,Government shutdown 2025 - lich bu (thong bao 09/12/2025),https://www.cftc.gov/MarketReports/CommitmentsofTraders/HistoricalSpecialAnnouncements/index.htm
+2025-11-18,2025-12-12,official,Government shutdown 2025 - lich bu (thong bao 09/12/2025),https://www.cftc.gov/MarketReports/CommitmentsofTraders/HistoricalSpecialAnnouncements/index.htm
+2025-11-25,2025-12-15,official,Government shutdown 2025 - lich bu (thong bao 09/12/2025),https://www.cftc.gov/MarketReports/CommitmentsofTraders/HistoricalSpecialAnnouncements/index.htm
+2025-12-02,2025-12-17,official,Government shutdown 2025 - lich bu (thong bao 09/12/2025),https://www.cftc.gov/MarketReports/CommitmentsofTraders/HistoricalSpecialAnnouncements/index.htm
+2025-12-09,2025-12-19,official,Government shutdown 2025 - lich bu (thong bao 09/12/2025),https://www.cftc.gov/MarketReports/CommitmentsofTraders/HistoricalSpecialAnnouncements/index.htm
+2025-12-16,2025-12-23,official,Government shutdown 2025 - lich bu (thong bao 09/12/2025),https://www.cftc.gov/MarketReports/CommitmentsofTraders/HistoricalSpecialAnnouncements/index.htm
+2026-12-01,2026-12-04,official,Lich cong bo chinh thuc thang 12/2026,https://www.cftc.gov/MarketReports/CommitmentsofTraders/ReleaseSchedule/index.htm
+2026-12-08,2026-12-11,official,Lich cong bo chinh thuc thang 12/2026,https://www.cftc.gov/MarketReports/CommitmentsofTraders/ReleaseSchedule/index.htm
+2026-12-14,2026-12-16,official,Lich cong bo chinh thuc thang 12/2026,https://www.cftc.gov/MarketReports/CommitmentsofTraders/ReleaseSchedule/index.htm

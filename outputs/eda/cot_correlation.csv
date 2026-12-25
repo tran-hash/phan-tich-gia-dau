@@ -1,0 +1,5 @@
+,net_position_ratio,npr_change,weekly_return,next_week_return
+net_position_ratio,1.0,0.114,-0.006,-0.032
+npr_change,0.114,1.0,0.12,0.008
+weekly_return,-0.006,0.12,1.0,0.102
+next_week_return,-0.032,0.008,0.102,1.0
